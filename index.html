@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Elements Demo - Tables, Lists, Image Maps & Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Web Elements Demonstration</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#tables">Tables</a></li>
+                <li><a href="#lists">Lists</a></li>
+                <li><a href="#imagemap">Image Maps</a></li>
+                <li><a href="#forms">Forms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TABLES SECTION -->
+        <section id="tables">
+            <h2>HTML Tables</h2>
+            <p>Tables are used to organize data in rows and columns.</p>
+
+            <h3>Student Grade Report</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Smith</td>
+                        <td>Mathematics</td>
+                        <td>92</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>Sarah Johnson</td>
+                        <td>English</td>
+                        <td>88</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Michael Brown</td>
+                        <td>Science</td>
+                        <td>85</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>Emily Davis</td>
+                        <td>History</td>
+                        <td>90</td>
+                        <td>A</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2"><strong>Average</strong></td>
+                        <td><strong>88.75</strong></td>
+                        <td><strong>A</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h3>Product Pricing Table</h3>
+            <table class="pricing-table">
+                <caption>Electronics Price List</caption>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Availability</th>
+                </tr>
+                <tr>
+                    <td>Laptop</td>
+                    <td>$899.99</td>
+                    <td>15</td>
+                    <td>In Stock</td>
+                </tr>
+                <tr>
+                    <td>Mouse</td>
+                    <td>$24.99</td>
+                    <td>50</td>
+                    <td>In Stock</td>
+                </tr>
+                <tr>
+                    <td>Keyboard</td>
+                    <td>$79.99</td>
+                    <td>0</td>
+                    <td>Out of Stock</td>
+                </tr>
+                <tr>
+                    <td>Monitor</td>
+                    <td>$299.99</td>
+                    <td>8</td>
+                    <td>In Stock</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- LISTS SECTION -->
+        <section id="lists">
+            <h2>HTML Lists</h2>
+            <p>Lists organize information in a structured format.</p>
+
+            <h3>Unordered List - Fruits</h3>
+            <ul class="custom-list">
+                <li>Apple</li>
+                <li>Banana</li>
+                <li>Orange</li>
+                <li>Mango</li>
+                <li>Strawberry</li>
+            </ul>
+
+            <h3>Ordered List - Steps to Make Tea</h3>
+            <ol class="steps-list">
+                <li>Boil water in a kettle</li>
+                <li>Place tea bag in a cup</li>
+                <li>Pour hot water into the cup</li>
+                <li>Let it steep for 3-5 minutes</li>
+                <li>Add milk and sugar to taste</li>
+                <li>Stir well and enjoy</li>
+            </ol>
+
+            <h3>Description List - Computer Terms</h3>
+            <dl class="description-list">
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language - used to create web pages</dd>
+                
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets - used to style web pages</dd>
+                
+                <dt>JavaScript</dt>
+                <dd>A programming language for creating interactive web pages</dd>
+                
+                <dt>DOM</dt>
+                <dd>Document Object Model - represents the structure of a web page</dd>
+            </dl>
+
+            <h3>Nested Lists - Website Structure</h3>
+            <ul class="nested-list">
+                <li>Home
+                    <ul>
+                        <li>About Us</li>
+                        <li>Contact</li>
+                    </ul>
+                </li>
+                <li>Services
+                    <ul>
+                        <li>Web Design</li>
+                        <li>Web Development</li>
+                        <li>SEO</li>
+                    </ul>
+                </li>
+                <li>Products
+                    <ul>
+                        <li>Software</li>
+                        <li>Templates</li>
+                        <li>Plugins</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- IMAGE MAPS SECTION -->
+        <section id="imagemap">
+            <h2>Image Maps</h2>
+            <p>Image maps allow you to define clickable regions on an image.</p>
+
+            <h3>Interactive Solar System</h3>
+            <img src="solar-system.png" alt="Solar System" usemap="#solarmap" class="imagemap">
+            
+            <map name="solarmap">
+                <area shape="circle" coords="50,50,20" href="sun.html" alt="Sun" title="Click to learn about the Sun">
+                <area shape="circle" coords="120,50,8" href="mercury.html" alt="Mercury" title="Click to learn about Mercury">
+                <area shape="circle" coords="160,50,10" href="venus.html" alt="Venus" title="Click to learn about Venus">
+                <area shape="circle" coords="200,50,12" href="earth.html" alt="Earth" title="Click to learn about Earth">
+                <area shape="circle" coords="250,50,10" href="mars.html" alt="Mars" title="Click to learn about Mars">
+            </map>
+
+            <h3>Interactive Keyboard Map</h3>
+            <img src="keyboard.png" alt="Keyboard" usemap="#keyboardmap" class="imagemap">
+            
+            <map name="keyboardmap">
+                <area shape="rect" coords="10,10,100,40" href="function-keys.html" alt="Function Keys" title="Learn about Function Keys">
+                <area shape="rect" coords="10,50,500,150" href="letter-keys.html" alt="Letter Keys" title="Learn about Letter Keys">
+                <area shape="rect" coords="10,160,500,200" href="special-keys.html" alt="Special Keys" title="Learn about Special Keys">
+            </map>
+        </section>
+
+        <!-- FORMS SECTION -->
+        <section id="forms">
+            <h2>HTML Forms</h2>
+            <p>Forms collect user input and data.</p>
+
+            <h3>Registration Form</h3>
+            <form action="/submit-form" method="POST" class="form-container">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <div class="form-group">
+                        <label for="firstname">First Name:</label>
+                        <input type="text" id="firstname" name="firstname" placeholder="Enter your first name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">Last Name:</label>
+                        <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Details</legend>
+
+                    <div class="form-group">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" placeholder="Choose a username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" placeholder="Enter a strong password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmpass">Confirm Password:</label>
+                        <input type="password" id="confirmpass" name="confirmpass" placeholder="Confirm your password" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+
+                    <div class="form-group">
+                        <label for="country">Country:</label>
+                        <select id="country" name="country" required>
+                            <option value="">--Select a Country--</option>
+                            <option value="usa">United States</option>
+                            <option value="canada">Canada</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="australia">Australia</option>
+                            <option value="india">India</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="state">State/Province:</label>
+                        <input type="text" id="state" name="state" placeholder="Enter your state or province">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="zip">Zip/Postal Code:</label>
+                        <input type="text" id="zip" name="zip" placeholder="Enter your zip code">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender:</label>
+                        <div class="radio-group">
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male" class="inline-label">Male</label>
+
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female" class="inline-label">Female</label>
+
+                            <input type="radio" id="other" name="gender" value="other">
+                            <label for="other" class="inline-label">Other</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Interests:</label>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="sports" name="interests" value="sports">
+                            <label for="sports" class="inline-label">Sports</label>
+
+                            <input type="checkbox" id="music" name="interests" value="music">
+                            <label for="music" class="inline-label">Music</label>
+
+                            <input type="checkbox" id="reading" name="interests" value="reading">
+                            <label for="reading" class="inline-label">Reading</label>
+
+                            <input type="checkbox" id="gaming" name="interests" value="gaming">
+                            <label for="gaming" class="inline-label">Gaming</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bio">Biography:</label>
+                        <textarea id="bio" name="bio" rows="5" columns="40" placeholder="Tell us about yourself..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        <label for="newsletter" class="inline-label">Subscribe to our newsletter</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms" class="inline-label">I agree to the terms and conditions</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn-submit">Register</button>
+                    <button type="reset" class="btn-reset">Clear</button>
+                </div>
+            </form>
+
+            <h3>Contact Form</h3>
+            <form action="/contact" method="POST" class="form-container">
+                <div class="form-group">
+                    <label for="contact-name">Name:</label>
+                    <input type="text" id="contact-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-email">Email:</label>
+                    <input type="email" id="contact-email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="attach">Attach File:</label>
+                    <input type="file" id="attach" name="attachment">
+                </div>
+
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+
+            <h3>Search Form</h3>
+            <form action="/search" method="GET" class="search-form">
+                <input type="search" name="q" placeholder="Search here..." required>
+                <button type="submit" class="btn-search">Search</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Elements Demo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
